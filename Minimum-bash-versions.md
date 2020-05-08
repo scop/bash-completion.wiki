@@ -18,7 +18,7 @@ LTS OS versions with bash 4.2:
 
 ## 4.4
 
-TBD, but will likely skip this directly to 5.0; see 4.3 OS's
+TBD, but will likely skip this directly to 5.0; see 4.2 LTS OS's
 
 LTS OS versions with bash 4.3:
 - Debian 8, EoL 2020-06-30
