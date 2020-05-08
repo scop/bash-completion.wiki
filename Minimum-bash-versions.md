@@ -1,7 +1,7 @@
 ## 4.2
 
-- code cleanups: negative array indexes (but not assignments); suspect grep: `[${#`
 - more robust test suite: `completion-display-width 0` in `inputrc`
+- code cleanups: negative array indexes (but not assignments); suspect grep: `[${#`
 - code cleanups: `test`/`[[` `-v`
 - TBD: lastpipe option
 
@@ -10,8 +10,8 @@ LTS OS versions with bash 4.1:
 
 ## 4.3
 
-- code cleanups: negative array indexes (but not assignments); suspect grep: `[${#`
 - code cleanups, major niceties: namerefs
+- code cleanups: negative array indexes (but not assignments); suspect grep: `[${#`
 
 LTS OS versions with bash 4.2:
 - CentOS 7 etc, EoL 2024-06-30
