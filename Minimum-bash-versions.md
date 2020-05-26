@@ -11,7 +11,7 @@ LTS OS versions with bash 4.1:
 ## 4.3
 
 - code cleanups, major niceties: namerefs
-- code cleanups: negative array indexes (but not assignments); suspect grep: `[${#`
+- code cleanups: negative array index assignments, unsetting; suspect grep: `[${#`
 
 LTS OS versions with bash 4.2:
 - CentOS 7 etc, EoL 2024-06-30
