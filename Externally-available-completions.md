@@ -4,4 +4,5 @@ Please keep the table sorted by the first listed executable.
 
 Executables | Upstream | Upstream version
 :-----------|:---------|:----------------
+`bat` | https://github.com/sharkdp/bat | > 0.18.1
 `slackpkg` | https://github.com/rworkman/slackpkg | >= 15.0.4
