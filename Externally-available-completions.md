@@ -6,3 +6,4 @@ Executables | Upstream | Upstream version
 :-----------|:---------|:----------------
 `bat` | https://github.com/sharkdp/bat | > 0.18.1
 `slackpkg` | https://github.com/rworkman/slackpkg | >= 15.0.4
+(too many to list) | https://github.com/karelzak/util-linux | >= 2.23
