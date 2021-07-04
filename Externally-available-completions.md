@@ -8,3 +8,11 @@ Please keep the table sorted by the first listed executable.
 | `git`       | https://github.com/git/git             | >= 1.4.3         | `contrib/completion/git-completion.bash` |
 | `slackpkg`  | https://github.com/rworkman/slackpkg   | >= 15.0.4        | `files/shell-completion/slackpkg.bash`   |
 | (many)      | https://github.com/karelzak/util-linux | >= 2.23          | `bash-completion/*`                      |
+
+The below is the list of the completions independent of `bash-completion`. These completions share the same naming convenation of the completion functions with `bash-completion`.
+
+| Executables | Upstream                               | Upstream version               | Completion script        |
+|:------------|:---------------------------------------|:-------------------------------|:-------------------------|
+| `fzf`       | https://github.com/junegunn/fzf        | >= 0.5.0 (fa5617e0)            | `shell/completion.bash`  |
+| (many)      | https://github.com/Bash-it/bash-it     | >= 2010-10-03 (initial commit) | `completion/available/*` |
+| (many)      | https://github.com/ohmybash/oh-my-bash | >= 2017-10-10 (e65c390b)       | `completions/*`          |
