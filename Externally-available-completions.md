@@ -2,8 +2,9 @@ This is a list of known "external" completions, i.e. ones that are not shipped w
 
 Please keep the table sorted by the first listed executable.
 
-Executables | Upstream | Upstream version
-:-----------|:---------|:----------------
-`bat` | https://github.com/sharkdp/bat | > 0.18.1
-`slackpkg` | https://github.com/rworkman/slackpkg | >= 15.0.4
-(too many to list) | https://github.com/karelzak/util-linux | >= 2.23
+| Executables | Upstream                               | Upstream version | Completion script                        |
+|:------------|:---------------------------------------|:-----------------|:-----------------------------------------|
+| `bat`       | https://github.com/sharkdp/bat         | > 0.18.1         | `assets/completions/bat.bash.in`         |
+| `git`       | https://github.com/git/git             | >= 1.4.3         | `contrib/completion/git-completion.bash` |
+| `slackpkg`  | https://github.com/rworkman/slackpkg   | >= 15.0.4        | `files/shell-completion/slackpkg.bash`   |
+| (many)      | https://github.com/karelzak/util-linux | >= 2.23          | `bash-completion/*`                      |
