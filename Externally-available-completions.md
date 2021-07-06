@@ -4,13 +4,19 @@ Please keep the table sorted by the first listed executable.
 
 | Executables | Upstream (available versions)                                                              | Path to completion script(s)              | Requires bash-completion |
 |:------------|:-------------------------------------------------------------------------------------------|:------------------------------------------|:-------------------------|
+| `adb`       | TODO: Android SDK | TODO | ? |
 | `bat`       | [sharkdp/bat](https://github.com/sharkdp/bat) (> 0.18.1)                                   | [`/assets/completions/bat.bash.in`](https://github.com/sharkdp/bat/blob/master/assets/completions/bat.bash.in)         | &#x2705;                 |
 | `fzf`       | [junegunn/fzf](https://github.com/junegunn/fzf) (>= 0.5.0 (fa5617e0))                      | [`/shell/completion.bash`](https://github.com/junegunn/fzf/blob/master/shell/completion.bash)                  | &#x2B1C;                 |
 | `git`       | [git/git](https://github.com/git/git) (>= 1.4.3)                                           | [`/contrib/completion/git-completion.bash`](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) | &#x2B1C;                 |
+| `mock`      | TODO: mock (> 1.1.0) | TODO | ? |
 | `module`, `ml` | [cea-hpc/modules](https://github.com/cea-hpc/modules) (>= 3.2.7)                        | [`/init/bash_completion.in`](https://github.com/cea-hpc/modules/blob/master/init/bash_completion.in) | &#x2B1C;                 |
 | `nmcli`     | [NetworkManager/NetworkManager](https://gitlab.freedesktop.org/NetworkManager/NetworkManager) (>= 0.9.8.0) | [`/src/nmcli/nmcli-completion`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager/-/blob/main/src/nmcli/nmcli-completion) | &#x2705;                 |
+| `op`        | TODO: op (>= 1.2.0) | TODO | ? |
+| `repomanage` | TODO: yum-utils (>= 1.1.24) | TODO | ? |
 | `reptyr`    | [nelhage/reptyr](https://github.com/nelhage/reptyr) (>= 0.7.0)                             | [`/reptyr.bash`](https://github.com/nelhage/reptyr/blob/master/reptyr.bash) | &#x2B1C;                 |
 | `slackpkg`  | [rworkman/slackpkg](https://github.com/rworkman/slackpkg) (>= 15.0.4)                      | [`/files/shell-completion/slackpkg.bash`](https://github.com/rworkman/slackpkg/blob/master/files/shell-completion/slackpkg.bash)   | &#x2705;                 |
+| `svn`, `svnadmin`, `svnlook` | TODO: subversion (>= 0.12.0) | TODO | ? |
+| `systemctl`, many more | [systemd/systemd](https://github.com/systemd/systemd) (>= 196) | [`/shell-completion/bash`](https://github.com/systemd/systemd/tree/main/shell-completion/bash) | &#x2B1C; |
 | `yum`       | [rpm-software-management/yum](https://github.com/rpm-software-management/yum) (>= 3.2.26)  | [`/etc/yum.bash`](https://github.com/rpm-software-management/yum/blob/master/etc/yum.bash)                 | &#x2B1C;                 |
 | (many)      | [Bash-it/bash-it](https://github.com/Bash-it/bash-it) (>= 2010-10-03 (initial commit))     | [`/completion/available/*`](https://github.com/Bash-it/bash-it/tree/master/completion/available)                 | &#x2B1C;                 |
 | (many)      | [ohmybash/oh-my-bash](https://github.com/ohmybash/oh-my-bash) (>= 2017-10-10 (e65c390b))   | [`/completions/*`](https://github.com/ohmybash/oh-my-bash/tree/master/completions)                          | &#x2B1C;                 |
