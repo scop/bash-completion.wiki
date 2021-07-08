@@ -11,7 +11,7 @@ Please keep the table sorted by the first listed executable.
 | `mock`      | [rpm-software-management/mock](https://github.com/rpm-software-management/mock) (> 1.1.0) | [`/mock/etc/bash_completion.d/mock`](https://github.com/rpm-software-management/mock/blob/main/mock/etc/bash_completion.d/mock) | &#x2705; |
 | `module`, `ml` | [cea-hpc/modules](https://github.com/cea-hpc/modules) (>= 3.2.7)                        | [`/init/bash_completion.in`](https://github.com/cea-hpc/modules/blob/master/init/bash_completion.in) | &#x2B1C;                 |
 | `nmcli`     | [NetworkManager/NetworkManager](https://gitlab.freedesktop.org/NetworkManager/NetworkManager) (>= 0.9.8.0) | [`/src/nmcli/nmcli-completion`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager/-/blob/main/src/nmcli/nmcli-completion) | &#x2705;                 |
-| `op`        | TODO: op (>= 1.2.0) | TODO | ? |
+| `op`        | [op (1Password)](https://support.1password.com/command-line/) (>= 1.2.0) | N/A (not open source); `op completion bash` outputs | &#x2B1C; |
 | `reptyr`    | [nelhage/reptyr](https://github.com/nelhage/reptyr) (>= 0.7.0)                             | [`/reptyr.bash`](https://github.com/nelhage/reptyr/blob/master/reptyr.bash) | &#x2B1C;                 |
 | `slackpkg`  | [rworkman/slackpkg](https://github.com/rworkman/slackpkg) (>= 15.0.4)                      | [`/files/shell-completion/slackpkg.bash`](https://github.com/rworkman/slackpkg/blob/master/files/shell-completion/slackpkg.bash)   | &#x2705;                 |
 | `svn`, various `svn*` | [subversion](https://subversion.apache.org/) (>= 0.12.0) | [`/tools/client-side/bash_completion`](https://svn.apache.org/viewvc/subversion/trunk/tools/client-side/bash_completion?view=markup) | &#x2B1C; |
