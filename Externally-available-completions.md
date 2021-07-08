@@ -4,7 +4,7 @@ Please keep the table sorted by the first listed executable.
 
 | Executables | Upstream (available versions)                                                              | Path to completion script(s)              | Requires bash-completion |
 |:------------|:-------------------------------------------------------------------------------------------|:------------------------------------------|:-------------------------|
-| `adb`       | TODO: Android SDK | TODO | ? |
+| `adb`       | [Android SDK, adb](https://android.googlesource.com/platform/packages/modules/adb/) | [`/adb.bash`](https://android.googlesource.com/platform/packages/modules/adb/+/refs/heads/master/adb.bash) | &#x2B1C; |
 | `bat`       | [sharkdp/bat](https://github.com/sharkdp/bat) (> 0.18.1)                                   | [`/assets/completions/bat.bash.in`](https://github.com/sharkdp/bat/blob/master/assets/completions/bat.bash.in)         | &#x2705;                 |
 | `fzf`       | [junegunn/fzf](https://github.com/junegunn/fzf) (>= 0.5.0 (fa5617e0))                      | [`/shell/completion.bash`](https://github.com/junegunn/fzf/blob/master/shell/completion.bash)                  | &#x2B1C;                 |
 | `git`       | [git/git](https://github.com/git/git) (>= 1.4.3)                                           | [`/contrib/completion/git-completion.bash`](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) | &#x2B1C;                 |
