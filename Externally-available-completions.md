@@ -15,7 +15,7 @@ Please keep the table sorted by the first listed executable.
 | `repomanage` | TODO: yum-utils (>= 1.1.24) | TODO | ? |
 | `reptyr`    | [nelhage/reptyr](https://github.com/nelhage/reptyr) (>= 0.7.0)                             | [`/reptyr.bash`](https://github.com/nelhage/reptyr/blob/master/reptyr.bash) | &#x2B1C;                 |
 | `slackpkg`  | [rworkman/slackpkg](https://github.com/rworkman/slackpkg) (>= 15.0.4)                      | [`/files/shell-completion/slackpkg.bash`](https://github.com/rworkman/slackpkg/blob/master/files/shell-completion/slackpkg.bash)   | &#x2705;                 |
-| `svn`, `svnadmin`, `svnlook` | TODO: subversion (>= 0.12.0) | TODO | ? |
+| `svn`, various `svn*` | [subversion](https://subversion.apache.org/) (>= 0.12.0) | [`/tools/client-side/bash_completion`](https://svn.apache.org/viewvc/subversion/trunk/tools/client-side/bash_completion?view=markup) | &#x2B1C; |
 | `systemctl`, many more | [systemd/systemd](https://github.com/systemd/systemd) (>= 196) | [`/shell-completion/bash`](https://github.com/systemd/systemd/tree/main/shell-completion/bash) | &#x2B1C; |
 | `yum`       | [rpm-software-management/yum](https://github.com/rpm-software-management/yum) (>= 3.2.26)  | [`/etc/yum.bash`](https://github.com/rpm-software-management/yum/blob/master/etc/yum.bash)                 | &#x2B1C;                 |
 | (many)      | [Bash-it/bash-it](https://github.com/Bash-it/bash-it) (>= 2010-10-03 (initial commit))     | [`/completion/available/*`](https://github.com/Bash-it/bash-it/tree/master/completion/available)                 | &#x2B1C;                 |
