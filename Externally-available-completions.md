@@ -34,9 +34,9 @@ Executables that can output their completion script to stdout are not listed her
 | (generator) | [kislyuk/argcomplete](https://github.com/kislyuk/argcomplete) | [`/argcomplete/shell_integration.py`](https://github.com/kislyuk/argcomplete/blob/develop/argcomplete/shell_integration.py), [`/argcomplete/bash_completion.d/python-argcomplete`](https://github.com/kislyuk/argcomplete/blob/develop/argcomplete/bash_completion.d/python-argcomplete)                    | &#x2B1C;                 |
 
 - The checkbox in the last column shows whether the completion script has dependencies on `bash-completion`.
-  The *standalone* completion scripts, which doesn't have dependencies on `bash-completion`, are listed to avoid possible name collisions with `bash-completion`.
-  Also, some of the sdandalone completion scripts are forks of `bash-completions`, so that it may be useful for porting fixes in `bash-completion` to these scripts.
-- The items with the first column being `(generator)` are automatic generator for completion scripts. They can be considered as an upstream of many automatically-generated completions.
+  The *standalone* completion scripts, which don't have dependencies on `bash-completion`, are listed to avoid possible name collisions with `bash-completion`.
+  Also, some of the standalone completion scripts are forks of `bash-completions`, so it may be useful for porting fixes in `bash-completion` to these scripts.
+- The items with the first column being `(generator)` are automatic generators for completion scripts. They can be considered as an upstream of many automatically-generated completions.
 
 ## Fallback 3rd-party completions
 
