@@ -2,7 +2,7 @@ This is a list of known "external" completions, i.e. ones that are not shipped w
 
 Please keep the table sorted by the first listed executable.
 
-Executables that can output their completion to stdout are not listed here; rather we should add a "fallback 3rd party completion loader" for them in the repo, search for "fallback 3rd party" in git logs for examples.
+Executables that can output their completion script to stdout are not listed here; rather we should add a "fallback 3rd party completion loader" for them in the repo, search for "fallback 3rd party" in git logs for examples. A part of the information is given in the next table.
 
 | Executables | Upstream (available versions)                                                              | Path to completion script(s)              | Requires bash-completion |
 |:------------|:-------------------------------------------------------------------------------------------|:------------------------------------------|:-------------------------|
@@ -37,3 +37,11 @@ Executables that can output their completion to stdout are not listed here; rath
   The *standalone* completion scripts, which doesn't have dependencies on `bash-completion`, are listed to avoid possible name collisions with `bash-completion`.
   Also, some of the sdandalone completion scripts are forks of `bash-completions`, so that it may be useful for porting fixes in `bash-completion` to these scripts.
 - The items with the first column being `(generator)` are automatic generator for completion scripts. They can be considered as an upstream of many automatically-generated completions.
+
+## Fallback 3rd-party completions
+
+The following is a table of fallback 3rd-party completions that the `bash-completion` loader supports. This is maintained to keep the version and dependency information and is not a complete list.
+
+| Executables | Upstream (available versions)                                                              | Path to completion script(s)              | Requires bash-completion |
+|:------------|:-------------------------------------------------------------------------------------------|:------------------------------------------|:-------------------------|
+| `op`        | [op (1Password)](https://support.1password.com/command-line/) (>= 1.2.0) | N/A (not open source); `op completion bash` outputs | &#x2B1C; |
