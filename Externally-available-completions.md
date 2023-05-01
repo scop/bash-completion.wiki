@@ -2,6 +2,8 @@ This is a list of known "external" completions, i.e. ones that are not shipped w
 
 Please keep the table sorted by the first listed executable.
 
+Executables that can output their completion to stdout are not listed here; rather we should add a "fallback 3rd party completion loader" for them in the repo, search for "fallback 3rd party" in git logs for examples.
+
 | Executables | Upstream (available versions)                                                              | Path to completion script(s)              | Requires bash-completion |
 |:------------|:-------------------------------------------------------------------------------------------|:------------------------------------------|:-------------------------|
 | `adb`       | [Android SDK, adb](https://android.googlesource.com/platform/packages/modules/adb/) | [`/adb.bash`](https://android.googlesource.com/platform/packages/modules/adb/+/refs/heads/master/adb.bash) | &#x2B1C; |
@@ -14,7 +16,6 @@ Please keep the table sorted by the first listed executable.
 | `mock`      | [rpm-software-management/mock](https://github.com/rpm-software-management/mock) (> 1.1.0) | [`/mock/etc/bash_completion.d/mock`](https://github.com/rpm-software-management/mock/blob/main/mock/etc/bash_completion.d/mock) | &#x2705; |
 | `module`, `ml` | [cea-hpc/modules](https://github.com/cea-hpc/modules) (>= 3.2.7)                        | [`/init/bash_completion.in`](https://github.com/cea-hpc/modules/blob/master/init/bash_completion.in) | &#x2B1C;                 |
 | `nmcli`     | [NetworkManager/NetworkManager](https://gitlab.freedesktop.org/NetworkManager/NetworkManager) (>= 0.9.8.0) | [`/src/nmcli/nmcli-completion`](https://gitlab.freedesktop.org/NetworkManager/NetworkManager/-/blob/main/src/nmcli/nmcli-completion) | &#x2705;                 |
-| `op`        | [op (1Password)](https://support.1password.com/command-line/) (>= 1.2.0) | N/A (not open source); `op completion bash` outputs | &#x2B1C; |
 | `osslsigncode`| [mtrojnar/osslsigncode](https://github.com/mtrojnar/osslsigncode) (> 2.2) | [`/osslsigncode.bash`](https://github.com/mtrojnar/osslsigncode/blob/master/osslsigncode.bash) | &#x2705;                 |
 | `p11-kit`, `trust` | [p11-glue/p11-kit](https://github.com/p11-glue/p11-kit/) (>= 0.23.19)| `/bash-completion/{`[`p11-kit`](https://github.com/p11-glue/p11-kit/tree/master/bash-completion/p11-kit),[`trust`](https://github.com/p11-glue/p11-kit/tree/master/bash-completion/trust)`}` | &#x2705; |
 | `reptyr`    | [nelhage/reptyr](https://github.com/nelhage/reptyr) (>= 0.7.0)                             | [`/reptyr.bash`](https://github.com/nelhage/reptyr/blob/master/reptyr.bash) | &#x2B1C;                 |
