@@ -12,7 +12,7 @@ LTS OS versions with bash 4.1:
 
 - code cleanups, major niceties: namerefs
 - code cleanups: negative array index assignments, unsetting; suspect grep: `[${#`
-- code cleanups: no longer need some array `nounset` defense like in '(($[#COMPREPLY[@]})) && COMPREPLY=("${COMPREPLY[@]/%/ }")` 
+- code cleanups: no longer need some array `nounset` defense like in `(($[#COMPREPLY[@]})) && COMPREPLY=("${COMPREPLY[@]/%/ }")` 
 
 LTS OS versions with bash 4.2:
 - RHEL and CentOS 7, EoL 2024-06-30 (ELS 2026-06-30)
