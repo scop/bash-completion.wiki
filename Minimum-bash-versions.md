@@ -26,13 +26,28 @@ Will likely skip this directly to 5.0 though; see 4.2 LTS OS's.
 LTS OS versions with bash 4.3:
 - Debian 8, EoL 2020-06-30
 - Ubuntu 14.04, EoL 2024-04
-- Ubuntu 16.04, EoL 2026-04
+- Ubuntu 16.04, EoL 2021-04-02/2021-04-02/2026-04-02 (standard/ESM)
 
 ## 5.0
 
 TBD
 
 LTS OS versions with bash 4.4:
-- RHEL 8 and derivatives, EoL 2029-05-31 
+- RHEL 8 and derivatives, EoL 2024-05-31/2029-05-31/2032-05-31 (full/maint/extended)
 - Debian 9, EoL 2022-06-30
-- Ubuntu 18.04, EoL 2028-04
+- Ubuntu 18.04, EoL 2023-05-31/2028-04-01 (standard/ESM)
+
+## 5.1
+
+TBD
+
+LTS OS versions with bash 5.0:
+- Debian 10, EoL 2024-06-30
+- Ubuntu 20.04, EoL 2022-10-01/2025-05-31/2030-04-02 (standard/security/ESM)
+
+## 5.2
+
+TBD
+
+LTS OS versions with bash 5.1:
+- RHEL 9 and derivatives, EoL 2027-05-31/2032-05-31/2035-05-31 (full/maint/extended)
