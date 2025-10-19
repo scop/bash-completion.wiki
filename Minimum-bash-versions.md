@@ -50,4 +50,6 @@ LTS OS versions with bash 5.0:
 TBD
 
 LTS OS versions with bash 5.1:
+- Debian 11, EoL 2026-08-31
 - RHEL 9 and derivatives, EoL 2027-05-31/2032-05-31/2035-05-31 (full/maint/extended)
+- Ubuntu 22.04, EoL 2024-09-30/2027-04-01/2032-04-09 (standard/security/ESM)
