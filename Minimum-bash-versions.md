@@ -53,3 +53,9 @@ LTS OS versions with bash 5.1:
 - Debian 11, EoL 2026-08-31
 - RHEL 9 and derivatives, EoL 2027-05-31/2032-05-31/2035-05-31 (full/maint/extended)
 - Ubuntu 22.04, EoL 2024-09-30/2027-04-01/2032-04-09 (standard/security/ESM)
+
+## 5.3
+
+- 5.3 fixes the Bash 4.3..5.2 bug with `trap INT` inside completion functions (see [#739 (comment)](https://github.com/scop/bash-completion/pull/739#issuecomment-1356376393), and [#827 (comment)](https://github.com/scop/bash-completion/pull/827#discussion_r985316266)), so we can implement finalize hooks ([#739](https://github.com/scop/bash-completion/pull/739)).
+- 5.3 implements `compopt -o fullquote`.
+- 5.3 has a bug in quoting inside quotations ([#1435](https://github.com/scop/bash-completion/issues/1435))
