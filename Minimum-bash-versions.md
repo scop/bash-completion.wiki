@@ -5,6 +5,9 @@
 - code cleanups: `test`/`[[` `-v`
 - TBD: lastpipe option
 
+Coverage in our test Docker images:
+- centos7
+
 4.2 as the minimum would mean dropping support for the following LTS OS versions that have 4.1:
 - CentOS 6 etc, EoL 2020-11-30
 
@@ -14,12 +17,18 @@
 - code cleanups: negative array index assignments, unsetting; suspect grep: `[${#`
 - code cleanups: no longer need some array `nounset` defense like in `(($[#COMPREPLY[@]})) && COMPREPLY=("${COMPREPLY[@]/%/ }")` 
 
+Coverage in our test Docker images:
+- ubuntu14
+
 4.3 as the minimum would mean dropping support for the following LTS OS versions that have 4.2:
 - RHEL and CentOS 7, EoL 2024-06-30 (ELS 2026-06-30)
 
 ## 4.4
 
 - code cleanups: parameter transformations (e.g. `${foo@Q}`)
+
+Coverage in our test Docker images:
+- (none as of 2025-12)
 
 Will likely skip this directly to 5.0 though; see 4.2 LTS OS's.
 
@@ -32,6 +41,9 @@ Will likely skip this directly to 5.0 though; see 4.2 LTS OS's.
 
 TBD
 
+Coverage in our test Docker images:
+- debian10 
+
 5.0 as the minimum would mean dropping support for the following LTS OS versions that have 4.4:
 - RHEL 8 and derivatives, EoL 2024-05-31/2029-05-31/2032-05-31 (full/maint/extended)
 - Debian 9, EoL 2022-06-30
@@ -41,6 +53,9 @@ TBD
 
 TBD
 
+Coverage in our test Docker images:
+- (none as of 2025-12)
+
 5.1 as the minimum would mean dropping support for the following LTS OS versions that have 5.0:
 - Debian 10, EoL 2024-06-30
 - Ubuntu 20.04, EoL 2022-10-01/2025-05-31/2030-04-02 (standard/security/ESM)
@@ -48,6 +63,9 @@ TBD
 ## 5.2
 
 TBD
+
+Coverage in our test Docker images:
+- (none as of 2025-12)
 
 5.2 as the minimum would mean dropping support for the following LTS OS versions that have 5.1:
 - Debian 11, EoL 2026-08-31
@@ -60,3 +78,7 @@ TBD
 - 5.3 fixes the Bash 4.3..5.2 bug with `trap INT` inside completion functions (see [#739 (comment)](https://github.com/scop/bash-completion/pull/739#issuecomment-1356376393), and [#827 (comment)](https://github.com/scop/bash-completion/pull/827#discussion_r985316266)), so we can implement finalize hooks ([#739](https://github.com/scop/bash-completion/pull/739)).
 - 5.3 implements `compopt -o fullquote`.
 - 5.3 has a bug in quoting inside quotations ([#1435](https://github.com/scop/bash-completion/issues/1435))
+
+Coverage in our test Docker images:
+- alpine (as of 2025-12)
+- fedoradev (as of 2025-12) 
