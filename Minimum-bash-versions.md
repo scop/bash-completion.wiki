@@ -5,7 +5,7 @@
 - code cleanups: `test`/`[[` `-v`
 - TBD: lastpipe option
 
-LTS OS versions with bash 4.1:
+If we make 4.2 the minimum, LTS OS versions with bash 4.1 we no longer support include:
 - CentOS 6 etc, EoL 2020-11-30
 
 ## 4.3
@@ -14,7 +14,7 @@ LTS OS versions with bash 4.1:
 - code cleanups: negative array index assignments, unsetting; suspect grep: `[${#`
 - code cleanups: no longer need some array `nounset` defense like in `(($[#COMPREPLY[@]})) && COMPREPLY=("${COMPREPLY[@]/%/ }")` 
 
-LTS OS versions with bash 4.2:
+If we make 4.3 the minimum, LTS OS versions with bash 4.2 we no longer support include:
 - RHEL and CentOS 7, EoL 2024-06-30 (ELS 2026-06-30)
 
 ## 4.4
@@ -23,7 +23,7 @@ LTS OS versions with bash 4.2:
 
 Will likely skip this directly to 5.0 though; see 4.2 LTS OS's.
 
-LTS OS versions with bash 4.3:
+If we make 4.4 the minimum, LTS OS versions with bash 4.3 we would no longer support include:
 - Debian 8, EoL 2020-06-30
 - Ubuntu 14.04, EoL 2024-04
 - Ubuntu 16.04, EoL 2021-04-02/2021-04-02/2026-04-02 (standard/ESM)
@@ -32,7 +32,7 @@ LTS OS versions with bash 4.3:
 
 TBD
 
-LTS OS versions with bash 4.4:
+If we make 5.0 the minimum, LTS OS versions with bash 4.4 we would no longer support include:
 - RHEL 8 and derivatives, EoL 2024-05-31/2029-05-31/2032-05-31 (full/maint/extended)
 - Debian 9, EoL 2022-06-30
 - Ubuntu 18.04, EoL 2023-05-31/2028-04-01 (standard/ESM)
@@ -41,7 +41,7 @@ LTS OS versions with bash 4.4:
 
 TBD
 
-LTS OS versions with bash 5.0:
+If we make 5.1 the minimum, LTS OS versions with bash 5.0 we would no longer support include:
 - Debian 10, EoL 2024-06-30
 - Ubuntu 20.04, EoL 2022-10-01/2025-05-31/2030-04-02 (standard/security/ESM)
 
@@ -49,7 +49,7 @@ LTS OS versions with bash 5.0:
 
 TBD
 
-LTS OS versions with bash 5.1:
+If we make 5.2 the minimum, LTS OS versions with bash 5.1 we would no longer support include:
 - Debian 11, EoL 2026-08-31
 - RHEL 9 and derivatives, EoL 2027-05-31/2032-05-31/2035-05-31 (full/maint/extended)
 - Ubuntu 22.04, EoL 2024-09-30/2027-04-01/2032-04-09 (standard/security/ESM)
