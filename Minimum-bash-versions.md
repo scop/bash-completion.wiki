@@ -30,7 +30,7 @@ Coverage in our test Docker images:
 Coverage in our test Docker images:
 - (none as of 2025-12)
 
-Will likely skip this directly to 5.0 though; see 4.2 LTS OS's.
+Will likely skip this directly to 5.0 though, as the following LTS OS's are largely EoL already (2025-12).
 
 4.4 as the minimum would mean dropping support for the following LTS OS versions that have 4.3:
 - Debian 8, EoL 2020-06-30
