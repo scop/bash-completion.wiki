@@ -82,3 +82,6 @@ Coverage in our test Docker images:
 Coverage in our test Docker images:
 - alpine (as of 2025-12)
 - fedoradev (as of 2025-12) 
+
+5.3 as the minimum would mean dropping support for the following LTS OS versions that have 5.2:
+- RHEL 10 and derivatives (EoL/editions TBD)
