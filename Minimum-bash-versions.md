@@ -29,6 +29,7 @@ Coverage in our test Docker images:
 
 Coverage in our test Docker images:
 - (none as of 2025-12)
+- Would be available in for example `almalinux:8` based one
 
 Will likely skip this directly to 5.0 though, as there were LTS versions with later EoL than any of these already dropped along with dropping 4.3 (see above).
 
