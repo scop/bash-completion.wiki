@@ -65,6 +65,9 @@ Coverage in our test Docker images:
 
 TBD
 
+- Debian 11 provides Python 3.10, while Debian 10 provides Python 3.7 by default. For this reason, the test suite needs to rely on Python 3.7 features until the test for Bash 5.1 in Debian 10 is dropped.
+  - `test/t/unit/test_unit_load.py`: `dirs_exist_ok` of `shutil.copytree` is only available from Python 3.8, so we are currently calling the external command `cp -R src dst` to copy the directory contents. With Debian 10 dropped, we can use simply `shutil.copytree(src, dst, dirs_exist_ok=True)`.
+
 Coverage in our test Docker images:
 - (none as of 2025-12)
 
