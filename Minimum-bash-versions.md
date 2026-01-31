@@ -26,6 +26,7 @@ Coverage in our test Docker images:
 ## 4.4
 
 - code cleanups: parameter transformations (e.g. `${foo@Q}`)
+- 4.4 fixed a bug that `${a[@]+"${a[@]}"}` generates a single word when `IFS` does not contain whitespace. We have workarounds to set `IFS=$' \t\n'` before `${a[@]+"${a[@]}"}`, which can be removed after we require Bash >= 4.4.
 
 Coverage in our test Docker images:
 - (none as of 2025-12)
