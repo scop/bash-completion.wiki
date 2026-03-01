@@ -81,7 +81,7 @@ Coverage in our test Docker images:
 
 - 5.3 implements funsubs (`${ ...; }`) and valsubs (`${| ...; }`). In particular, we can directly call our helper functions that return results in `RETRY`.
 - 5.3 fixes the Bash 4.3..5.2 bug with `trap INT` inside completion functions (see [#739 (comment)](https://github.com/scop/bash-completion/pull/739#issuecomment-1356376393), and [#827 (comment)](https://github.com/scop/bash-completion/pull/827#discussion_r985316266)), so we can implement finalize hooks ([#739](https://github.com/scop/bash-completion/pull/739)).
-- 5.3 implements `compopt -o fullquote`.
+- 5.3 implements `compopt -o fullquote` (cf [#1471 (comment)](https://github.com/scop/bash-completion/pull/1471#discussion_r2462960818)).
 - 5.3 has a bug in quoting inside quotations ([#1435](https://github.com/scop/bash-completion/issues/1435))
 
 Coverage in our test Docker images:
