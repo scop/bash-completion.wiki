@@ -52,8 +52,7 @@ Coverage in our test Docker images:
 - Ubuntu 18.04, EoL 2023-05-31/2028-04-01 (standard/ESM)
 
 ## 5.1
-
-TBD
+- Here-documents and here-strings don't use temporary files anymore for small strings (less then pipe buffer size)
 
 Coverage in our test Docker images:
 - (none as of 2025-12)
