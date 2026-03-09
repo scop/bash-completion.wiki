@@ -27,6 +27,7 @@ Coverage in our test Docker images:
 
 - code cleanups: parameter transformations (e.g. `${foo@Q}`)
 - 4.4 fixed a bug that `${a[@]+"${a[@]}"}` generates a single word when `IFS` does not contain whitespace. We have workarounds to set `IFS=$' \t\n'` before `${a[@]+"${a[@]}"}`, which can be removed after we require Bash >= 4.4.
+- 4.4 fixed a bug that the unquoted here strings `<<< $var` are unexpectedly split and re-joined (see [#932](https://github.com/scop/bash-completion/issues/932)), so we don't always have to quote the entire word of a here string.
 
 Coverage in our test Docker images:
 - (none as of 2025-12)
